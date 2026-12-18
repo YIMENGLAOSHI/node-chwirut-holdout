@@ -15,8 +15,11 @@ model y = exp(-b1*x)/(b2+b3*x) has an analytic Jacobian:
     df/db3 = -x*exp(-b1*x)/(b2+b3*x)^2
 """
 import math
+from pathlib import Path
 
 from chwirut_data import load, split, data_sha256
+
+DATA_FILE = Path(__file__).resolve().parent / "data" / "Chwirut2.dat"
 
 
 def model(b, x):
@@ -130,7 +133,7 @@ def rel(a, b):
 
 
 def run():
-    rows = load("Chwirut2.dat")
+    rows = load(str(DATA_FILE))
     train, hold = split(rows, 5.0)
     out = {}
     out["n_obs"] = len(rows)
