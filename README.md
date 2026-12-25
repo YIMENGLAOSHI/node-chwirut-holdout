@@ -3,8 +3,8 @@
 
 > [!IMPORTANT]
 > **🔒 本仓已归档（只读）** · `Python` · 最后推送 2026-12-03 · 9 次提交 · **SID 金标准节点**
-> 内容保留作历史追溯；最新有效版本见 [garden-registry](https://github.com/yimeng2026/garden-registry)。
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> 内容保留作历史追溯；最新有效版本见 [garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)。
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 > 一个工程项目/技术主张要算「被验证」，不能靠自称，要靠**真实数据 + 拟前冻结协议 + 独立复算 + 负对照 + 明确边界**。
 > 本节点用 NIST 公开基准数据集 **Chwirut2**，把一个已存在的预注册留出协议**用完全独立的 stdlib 实现重跑一遍**，并证明这套审计既能放行真信号、也能拒绝坏拟合。
